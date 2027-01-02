@@ -18,18 +18,18 @@
     <a href="https://github.com/chetra-seng"><img src="https://komarev.com/ghpvc/?username=chetra-seng"><a/>
 </p>
 
-Senior Software Engineer at Techo Startup Center in Phnom Penh, Cambodia.
-I build government and internal systems, including payments, approval workflows and digital identity.
+👨🏻‍💻 Senior Software Engineer at Techo Startup Center in Phnom Penh, Cambodia.  
+🏛️ I build government and internal systems, including payments, approval workflows and digital identity.
 
-## Tech stack
+## 🛠️ Tech stack
 
-- **Languages:** Java, TypeScript, JavaScript, Python, Go, SQL, Solidity
-- **Backend:** Spring Boot, Spring Security, Express, PostgreSQL, MongoDB
-- **Frontend:** React, Next.js, Angular, TanStack, Tailwind CSS
-- **DevOps:** Docker, Kubernetes, Argo CD, Jenkins, GitHub Actions
-- **Testing:** JUnit, Playwright
+- 💻 **Languages:** Java, TypeScript, JavaScript, Python, Go, SQL, Solidity
+- ⚙️ **Backend:** Spring Boot, Spring Security, Express, PostgreSQL, MongoDB
+- 🎨 **Frontend:** React, Next.js, Angular, TanStack, Tailwind CSS
+- 🚀 **DevOps:** Docker, Kubernetes, Argo CD, Jenkins, GitHub Actions
+- 🧪 **Testing:** JUnit, Playwright
 
-## GitHub stats
+## 📊 GitHub stats
 
 <p align="center">
     <a href="https://github.com/chetra-seng">
@@ -49,6 +49,8 @@ I build government and internal systems, including payments, approval workflows 
     </a>
 </p>
 
-Most of my work is in private repositories. I also teach Spring Boot and mentor hackathon teams.
+🔒 Most of my work is in private repositories.
+
+🎓 I also teach Spring Boot and mentor hackathon teams.
 
 🌐 [chetraseng.com](https://chetraseng.com) · ✉️ contact@chetraseng.com
