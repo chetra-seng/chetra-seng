@@ -29,6 +29,11 @@
 - 🚀 **DevOps:** Docker, Kubernetes, Argo CD, Jenkins, GitHub Actions
 - 🧪 **Testing:** JUnit, Playwright
 
+## 🌱 Currently learning
+
+- 🤖 **LLMs and AI:** agents, tool calling and MCP
+- 📈 **Data engineering:** data pipelines with Python, SQL and Docker
+
 ## 📊 GitHub stats
 
 <p align="center">
